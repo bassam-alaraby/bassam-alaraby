@@ -13,19 +13,19 @@ github      github.com/bassam-alaraby
 html        ████████████████████  27%
 python      ███████████████████   25%
 javascript  ████████████████      21%
-css         ██████████████        18%
-c           █████                  6%
+css         █████████████         18%
+c           █████                  7%
 shell       █                      2%
 ```
 
 ### `~ $ ls -t projects | head -5`
 
 ```text
+2026-12-25  al-qadia-momken
 2026-11-27  bio-page
 2026-11-15  cv-builder
 2026-11-09  fortyguard
 2026-11-06  hidden-wifi-omarchy
-2026-10-29  cs50-solutions
 ```
 
 ### `~ $ stats`
@@ -35,10 +35,10 @@ repositories   17
 stars          8
 forks          1
 followers      7
-commits        1,691
+commits        1,699
 PRs            4
 issues         2
-contributions  1,736 (last 12 months)
+contributions  1,744 (last 12 months)
 ```
 
 ### `~ $ contact`
