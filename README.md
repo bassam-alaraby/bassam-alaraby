@@ -10,35 +10,35 @@ github      github.com/bassam-alaraby
 ### `~ $ cat stack.txt`
 
 ```text
-html        ████████████████████  27%
-python      ███████████████████   25%
-javascript  ████████████████      21%
-css         █████████████         18%
-c           █████                  7%
-shell       █                      2%
+kotlin      ████████████████████  50%
+html        █████                 14%
+python      █████                 13%
+javascript  ████                  10%
+css         ████                   9%
+c           █                      3%
 ```
 
 ### `~ $ ls -t projects | head -5`
 
 ```text
+2026-12-29  geeb
 2026-12-25  al-qadia-momken
 2026-11-27  bio-page
 2026-11-15  cv-builder
 2026-11-09  fortyguard
-2026-11-06  hidden-wifi-omarchy
 ```
 
 ### `~ $ stats`
 
 ```text
-repositories   17
-stars          8
+repositories   18
+stars          9
 forks          1
 followers      7
-commits        1,742
+commits        1,764
 PRs            4
-issues         31
-contributions  1,817 (last 12 months)
+issues         42
+contributions  1,850 (last 12 months)
 ```
 
 ### `~ $ contact`
