@@ -10,11 +10,11 @@ github      github.com/bassam-alaraby
 ### `~ $ cat stack.txt`
 
 ```text
-kotlin      ████████████████████  50%
-html        █████                 14%
+kotlin      ████████████████████  49%
+html        ██████                14%
 python      █████                 13%
 javascript  ████                  10%
-css         ████                   9%
+css         ████                  10%
 c           █                      3%
 ```
 
@@ -35,10 +35,10 @@ repositories   18
 stars          9
 forks          1
 followers      7
-commits        1,764
+commits        1,766
 PRs            4
 issues         42
-contributions  1,850 (last 12 months)
+contributions  1,852 (last 12 months)
 ```
 
 ### `~ $ contact`
