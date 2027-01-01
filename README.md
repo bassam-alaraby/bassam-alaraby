@@ -10,18 +10,18 @@ github      github.com/bassam-alaraby
 ### `~ $ cat stack.txt`
 
 ```text
-kotlin      ████████████████████  49%
-html        ██████                14%
-python      █████                 13%
-javascript  ████                  10%
-css         ████                  10%
-c           █                      3%
+kotlin      ████████████████████  60%
+python      ████                  11%
+html        ███                   10%
+javascript  ███                    8%
+css         ██                     7%
+c           █                      2%
 ```
 
 ### `~ $ ls -t projects | head -5`
 
 ```text
-2026-12-29  geeb
+2026-12-31  geeb
 2026-12-25  al-qadia-momken
 2026-11-27  bio-page
 2026-11-15  cv-builder
@@ -35,10 +35,10 @@ repositories   18
 stars          9
 forks          1
 followers      7
-commits        1,855
+commits        1,899
 PRs            4
-issues         42
-contributions  1,941 (last 12 months)
+issues         48
+contributions  1,991 (last 12 months)
 ```
 
 ### `~ $ contact`
